@@ -1,0 +1,16 @@
+{
+  "name": "new-app",
+  "version": "1.0.0",
+  "description": "later",
+  "license": "UNLICENSED",
+  "author": "me",
+  "type": "commonjs",
+  "main": "main.js",
+"scripts": {
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "electron": "electron ."
+}
+  
+  
+  }
